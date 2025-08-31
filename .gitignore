@@ -1,0 +1,11 @@
+# Ignorar ambiente virtual
+venv/
+
+# Arquivos Python compilados
+__pycache__/
+*.pyc
+*.pyo
+
+# Configurações do editor
+*.swp
+.vscode/
