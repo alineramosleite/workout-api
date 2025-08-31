@@ -28,8 +28,6 @@ venv\Scripts\activate
 source venv/Scripts/activate
 ```
 
-uvicorn app.main:app --reload
-
 2. Instalar as dependências:
 
 ```bash
